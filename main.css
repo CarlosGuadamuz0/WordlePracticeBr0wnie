@@ -58,6 +58,19 @@ body {
     text-align: center;
     border-color: #333;
 }
+
+.keyboard {
+    /* Utiliza Flexbox para centrar y distribuir las filas de teclas */
+    display: flex;
+    flex-direction: column; /* Coloca las filas de forma vertical */
+    align-items: center; /* Centra las filas horizontalmente */
+    
+    /* Posiciona el teclado en la parte inferior del contenedor */
+    width: 100%;
+    margin-top: auto; /* Esto empujará el teclado hacia abajo, dejando el espacio superior libre para el resto del contenido. */
+    padding-bottom: 20px; /* Un poco de espacio para que no se pegue al borde inferior */
+}
+
 .key {
     display: inline-flex;
     align-items: center;
