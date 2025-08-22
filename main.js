@@ -208,3 +208,12 @@ document.addEventListener("keydown", (e) => {
     submit();
   }
 });
+window.visualViewport.addEventListener('resize', () => {
+  const visualViewportHeight = window.visualViewport.height;
+  const layoutViewportHeight = window.innerHeight;
+  const keyboardHeight = layoutViewportHeight - visualViewportHeight;
+
+  // Ajusta la posición o el tamaño del contenedor principal
+  const container = document.querySelector('.container');
+  container.style.marginBottom = `${keyboardHeight}px`;
+});
