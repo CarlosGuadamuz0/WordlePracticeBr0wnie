@@ -1,0 +1,17 @@
+{
+  "wordList": [
+    "APPLE", "BERRY", "CHERRY", "GRAPE", "MELON", "PEACH", "PLUM",
+    "BANANA", "ORANGE", "LEMON", "MANGO", "PAPAYA", "GUAVA", "LYCHEE",
+    "KIWI", "FIG", "DATE", "OLIVE", "APRICOT", "PEAR", "COCONUT",
+    "TIGER", "LION", "BEAR", "ZEBRA", "EAGLE", "SHARK", "WHALE",
+    "HORSE", "PANDA", "SNAKE", "FROG", "RABBIT", "CAMEL", "MONKEY",
+    "RED", "BLUE", "GREEN", "YELLOW", "PURPLE", "BLACK", "WHITE",
+    "ORANGE", "BROWN", "PINK", "GRAY", "CYAN", "MAGENTA",
+    "TABLE", "CHAIR", "PHONE", "LAPTOP", "PENCIL", "BOOK", "CLOCK",
+    "MIRROR", "BOTTLE", "WINDOW", "DOOR", "CUP", "PLATE", "CANDLE",
+    "PARIS", "LONDON", "TOKYO", "MADRID", "ROME", "BERLIN", "DUBAI",
+    "SYDNEY", "CAIRO", "RIO", "MOSCOW", "DELHI", "MIAMI", "TORONTO",
+    "MUSIC", "DANCE", "LIGHT", "SHADOW", "STAR", "MOON", "EARTH",
+    "WATER", "FIRE", "WIND", "STONE", "SWORD", "MAGIC", "DREAM"
+  ]
+}
