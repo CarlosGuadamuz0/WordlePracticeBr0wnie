@@ -14,7 +14,31 @@
     box-shadow: 1ch 0px 25px rgb(0, 0, 0);
     display: flex;
 }
-
+@media screen and (max-width: 768px) {
+    .container {
+        width: 90%;
+        margin: 2% auto;
+        border-radius: 20px;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    }
+    .attempts-table {
+        width: 90%;
+    }
+    .attempts-table th, .attempts-table td {
+        padding: 6px;
+        font-size: 14px;
+    }
+    .key {
+        min-width: 15px;
+        height: 25px;
+        padding: 3px 8px;
+        font-size: 14px;
+        margin: 2px;
+    }
+    h1 {
+        font-size: 2em;
+    }
+}
 body {
     font-family: Arial, sans-serif;
     background-color: #f0f0f0;
